@@ -48,5 +48,5 @@ Automated high-volume candidate screening and call overflow handling powered by 
 - [ ] Set up webhook / Overflow Trigger API listener and queue threshold rules
 - [ ] Configure Sarvam STT, TTS, telephony integration, and role-specific SOP prompts
 - [ ] Implement qualification scoring logic and human escalation/transfer rules
-- [ ] Build ATS sync payload, transcript/summary storage, and recruiter review view
+- [ ] Build ATS sync payload, transcript/summary storage, and recruiter review views
 
